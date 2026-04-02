@@ -1,0 +1,441 @@
+{
+  "info": {
+    "_postman_id": "802b3dcf-ebc4-45f6-bf5b-66c1ede9668d",
+    "name": "dexola-tech/engineering-assessment1",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "1253491"
+  },
+  "item": [
+    {
+      "name": "Get account balance",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3001/api/assesment/account/0x7f5f2cF1aec83bF0c74DF566a41aa7ed65EA84Ea",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "assesment",
+            "account",
+            "0x7f5f2cF1aec83bF0c74DF566a41aa7ed65EA84Ea"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Get account balance",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3001/api/assesment/account/0x7f5f2cF1aec83bF0c74DF566a41aa7ed65EA84Ea",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3001",
+              "path": [
+                "api",
+                "assesment",
+                "account",
+                "0x7f5f2cF1aec83bF0c74DF566a41aa7ed65EA84Ea"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "http://localhost:3001"
+            },
+            {
+              "key": "Vary",
+              "value": "Origin"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "90"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"5a-b02QawxSHnnvNNFn2JY+Of2rRs4\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 02 Apr 2026 17:46:57 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"account\": \"0x7f5f2cF1aec83bF0c74DF566a41aa7ed65EA84Ea\",\n    \"balance\": \"12.822781156524983912\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Create Account",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3001/api/assesment/create-account",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "assesment",
+            "create-account"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Create Account",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3001/api/assesment/create-account",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3001",
+              "path": [
+                "api",
+                "assesment",
+                "create-account"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "http://localhost:3001"
+            },
+            {
+              "key": "Vary",
+              "value": "Origin"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "174"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"ae-bwAZF63q/63oifYd/GGwb0dPfCI\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 02 Apr 2026 17:47:15 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"status\": true,\n    \"message\": \"\",\n    \"data\": {\n        \"privateKey\": \"0xa0588e93f88c0c2d649568b98504a94c553886a1274db21cb5af177828541bf7\",\n        \"address\": \"0x7A7eF55c4E1a2f7105EF77291630b146987f705f\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Token Balance",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3001/api/assesment/token-balance/0x89dbF5e43C736D24403C1DcC3fFf465a3a63DCe5",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "assesment",
+            "token-balance",
+            "0x89dbF5e43C736D24403C1DcC3fFf465a3a63DCe5"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Token Balance",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3001/api/assesment/token-balance/0x89dbF5e43C736D24403C1DcC3fFf465a3a63DCe5",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3001",
+              "path": [
+                "api",
+                "assesment",
+                "token-balance",
+                "0x89dbF5e43C736D24403C1DcC3fFf465a3a63DCe5"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "http://localhost:3001"
+            },
+            {
+              "key": "Vary",
+              "value": "Origin"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "256"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"100-k9E8vGgNo8P1xjMo69Le/5V3ocg\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 02 Apr 2026 18:09:47 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"status\": true,\n    \"message\": \"Token balance fetched successfully\",\n    \"data\": {\n        \"token_balance\": \"999995264.702715449000000024\",\n        \"public_link\": \"https://testnet.bscscan.com/token/0x10f22e7De29faE6536f7946270B461912162327b?a=0x89dbF5e43C736D24403C1DcC3fFf465a3a63DCe5\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get Contract info",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3001/api/assesment/contract-details",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "assesment",
+            "contract-details"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Get Contract info",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3001/api/assesment/contract-details",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3001",
+              "path": [
+                "api",
+                "assesment",
+                "contract-details"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "http://localhost:3001"
+            },
+            {
+              "key": "Vary",
+              "value": "Origin"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "202"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"ca-ziNZgckMazKxy5AATH5xXQ0XYlM\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 02 Apr 2026 18:02:15 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"chainName\": \"Binance Testnet\",\n    \"contractAddress\": \"0x10f22e7De29faE6536f7946270B461912162327b\",\n    \"explorerURL\": \"https://testnet.bscscan.com/address/0x10f22e7De29faE6536f7946270B461912162327b#readContract\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Token-details",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3001/api/assesment/token-details/0x89dbF5e43C736D24403C1DcC3fFf465a3a63DCe5",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "assesment",
+            "token-details",
+            "0x89dbF5e43C736D24403C1DcC3fFf465a3a63DCe5"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Token-details",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3001/api/assesment/token-details/0x89dbF5e43C736D24403C1DcC3fFf465a3a63DCe5",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3001",
+              "path": [
+                "api",
+                "assesment",
+                "token-details",
+                "0x89dbF5e43C736D24403C1DcC3fFf465a3a63DCe5"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "http://localhost:3001"
+            },
+            {
+              "key": "Vary",
+              "value": "Origin"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "294"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"126-3DVcQsbaeGR+TMGZNZHjIBOxnGM\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 02 Apr 2026 18:25:11 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"status\": true,\n    \"message\": \"Token details fetched successfully\",\n    \"data\": {\n        \"balance\": 999995264.7027154,\n        \"totalSupply\": 1000000000,\n        \"symbol\": \"ByePix\",\n        \"decimals\": 18,\n        \"public_link\": \"https://testnet.bscscan.com/token/0x10f22e7De29faE6536f7946270B461912162327b?a=0x89dbF5e43C736D24403C1DcC3fFf465a3a63DCe5\"\n    }\n}"
+        }
+      ]
+    }
+  ]
+}

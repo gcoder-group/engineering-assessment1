@@ -1,84 +1,156 @@
-# Engineering Assessment
+# 🚀 Web3 Engineering Assessment – Token API
 
-## 📝 Objective
+## 📌 Overview
 
-The goal of this assessment is to evaluate your ability to:
-
-Work with Web3 technologies and integrate blockchain functionality into a decentralized application (dApp).
-
----
-
-## 📌 Task Instructions
-
-1. **Create a New API Endpoint**
-
-   - Add a new API endpoint in `src/index.js` named:
-
-     ```
-     [Name]ApiTest
-     ```
-
-2. **Smart Contract Interaction**
-
-   - Select any **pre-deployed** or **public smart contract** (mainnet or testnet).
-   
-   - Fetch some data (any useful information such as balance, contract state, or public variables).
-   
-   - The logic should fetch data through your new API endpoint.
-
-
-3. **Output**
-
-   - The result should be printed to the console.
-   - No need for complex UI or data persistence 
-   - just demonstrate that the data was fetched successfully.
+This project is a backend API built as part of a Web3 engineering assessment.
+It interacts with a deployed smart contract on Binance Testnet to fetch real-time blockchain data.
 
 ---
 
-## 📤 Submission
+## 🧠 Features
 
-Once completed, submit one of the following:
+* ✅ Create new wallet accounts
+* ✅ Fetch native BNB balance
+* ✅ Fetch token balance (BEP-20)
+* ✅ Fetch token details:
 
-- **short video** recording your work.
-- **screenshots** showing the API call and console result.
-- **Github Link** where your assessment result were pushed.
+  * Balance
+  * Total Supply
+  * Symbol
+  * Decimals
+* ✅ Public explorer links (BscScan)
+* ✅ Input validation using web3-validator
+* ✅ Clean modular architecture
+
+---
+
+## ⚙️ Tech Stack
+
+* Node.js
+* Express.js
+* Web3.js (v4)
+* web3-validator
+* Binance Smart Chain (Testnet RPC)
 
 ---
 
-## ⏰ Time Expectation
+## 📂 Project Structure
 
-- Estimated time to complete: **30–60 minutes**.
+```id="pjf3n2"
+src/
+│── routes/        # API routes
+│── utils/         # Web3 helper functions
+│── config/        # Config files
+│── index.js       # Entry point
+```
+
+---
+
+## 🔗 API Endpoints
+
+### 1️⃣ Create Account
+
+```id="p9t2np"
+POST /create-account
+```
 
 ---
 
-## ⚙️ Notes
+### 2️⃣ Get BNB Balance
 
-You may use any blockchain provider such as:
-
-  - **ethers.js**
-  - **web3.js**
-  - Any public RPC provider (Infura, Alchemy, QuickNode, etc.)
-  
-Keep your code **clean, simple, and easy to review**.
-
-Handle errors gracefully where possible.
-
-Complete the task within the provided assessment project only and do not use a separate codebase.
+```id="9h6p9z"
+GET /account/:address
+```
 
 ---
-## 🚀 Quick Start Guide
 
-To run the project locally:
+### 3️⃣ Get Token Balance
 
-```bash
-# Clone the repository (if provided)
-git clone [repo-url]
+```id="qyx5tq"
+GET /token-balance/:accountAddress
+```
 
-# Move into the project directory
-cd [project-folder]
+---
 
-# Install dependencies
+### 4️⃣ Get Token Details ⭐
+
+```id="2x7n6o"
+GET /token-details/:accountAddress
+```
+
+---
+
+### 5️⃣ Contract Info
+
+```id="5v0c2q"
+GET /contract-details
+```
+
+---
+
+## 📬 Postman Collection
+
+👉 A Postman collection is included in this repository for easy testing.
+
+**Steps:**
+
+1. Open Postman
+2. Import the collection JSON file
+3. Run APIs directly
+
+---
+
+## 🧪 Example Response
+
+```json id="t1i9jq"
+{
+  "balance": "120.5",
+  "totalSupply": "1000000",
+  "symbol": "USDT",
+  "decimals": 18
+}
+```
+
+---
+
+## ▶️ Getting Started
+
+```bash id="8q8z9v"
+git clone <repo-url>
+cd <project-folder>
 npm install
-
-# Start the server
 npm start
+```
+
+---
+
+## 🌐 Explorer Links
+
+* BSC Testnet Explorer used:
+  https://testnet.bscscan.com
+
+---
+
+## 🎥 Demo
+
+👉 YouTube video link : https://youtu.be/jt7zvurOO6I
+
+---
+
+## 📌 Assessment Notes
+
+* Completed within the given timeframe
+* Focused on clean and scalable backend design
+* Implemented real blockchain interaction
+
+---
+
+## 🙌 Author
+
+**Gourav Namdev**
+
+---
+
+## ⭐ Feedback
+
+If you like this project, feel free to star ⭐ the repository!
