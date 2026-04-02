@@ -53,6 +53,8 @@ src/
 ```id="p9t2np"
 POST /create-account
 ```
+<img width="1427" height="947" alt="image" src="https://github.com/user-attachments/assets/e62ffa2e-4817-4451-b191-9b93c444a496" />
+
 
 ---
 
@@ -61,6 +63,8 @@ POST /create-account
 ```id="9h6p9z"
 GET /account/:address
 ```
+<img width="1426" height="972" alt="image" src="https://github.com/user-attachments/assets/36f6d494-2081-4902-8784-86f661408226" />
+
 
 ---
 
@@ -69,6 +73,7 @@ GET /account/:address
 ```id="qyx5tq"
 GET /token-balance/:accountAddress
 ```
+<img width="1442" height="965" alt="image" src="https://github.com/user-attachments/assets/56a7943d-1eee-479f-b899-647177ae8167" />
 
 ---
 
@@ -77,6 +82,7 @@ GET /token-balance/:accountAddress
 ```id="2x7n6o"
 GET /token-details/:accountAddress
 ```
+<img width="1432" height="983" alt="image" src="https://github.com/user-attachments/assets/04092c12-cecf-4c06-82ac-0c73c8c9ad67" />
 
 ---
 
@@ -85,6 +91,7 @@ GET /token-details/:accountAddress
 ```id="5v0c2q"
 GET /contract-details
 ```
+<img width="1443" height="923" alt="image" src="https://github.com/user-attachments/assets/6823475b-f66e-48b5-94ae-e17df235ae98" />
 
 ---
 
